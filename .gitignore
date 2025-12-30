@@ -1,0 +1,28 @@
+# Negeer mappen van besturingssystemen
+.DS_Store
+Thumbs.db
+
+# Negeer mappen met afhankelijkheden (bijv. voor Node.js)
+node_modules/
+
+# Negeer bestanden met gevoelige info (wachtwoorden/API keys)
+.env
+
+# Negeer logbestanden
+*.log
+
+### react ###
+.DS_*
+*.log
+logs
+**/*.backup.*
+**/*.back.*
+
+node_modules
+bower_components
+
+*.sublime*
+
+psd
+thumb
+sketch
